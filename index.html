@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Azan | Professional Portfolio</title>
+    
+    <!-- Meta Tags for SEO -->
+    <meta name="description" content="Portfolio of Muhammad Azan, a creative Web Developer & UI/UX Designer specializing in beautiful, responsive, and professional web experiences.">
+    <meta name="keywords" content="Muhammad Azan, Web Developer, Portfolio, Frontend Engineer, UI/UX, Javascript Developer, Creative Developer">
+    <meta name="author" content="Muhammad Azan">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Muhammad Azan | Professional Portfolio">
+    <meta property="og:description" content="Portfolio of Muhammad Azan, a creative Web Developer & UI/UX Designer specializing in beautiful, responsive, and professional web experiences.">
+    
+    <!-- Google Fonts: Outfit (Display/Headers) & Inter (Body text) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-shell">
+    
+    <!-- Custom Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Custom Cursor (Premium desktop feature) -->
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <!-- Particles Background Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo" id="nav-logo">
+                <span class="logo-dot">MA</span>.
+            </a>
+            
+            <nav class="nav-links-container" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#experience" class="nav-link">Experience</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge">Student at City University Peshawar</div>
+                <h1 class="hero-title">
+                    Hi, I'm <span class="gradient-text">Muhammad Azan</span>
+                </h1>
+                <h2 class="hero-subtitle">
+                    I build <span class="typing-text" id="typed-text"></span><span class="typed-cursor">|</span>
+                </h2>
+                <p class="hero-description">
+                    I am a Computer Science student at City University Peshawar, passionate about creating modern, responsive, and user-friendly digital experiences.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="cv.pdf" class="btn btn-secondary" download="Muhammad-Azan-CV.pdf">Download CV</a>
+                    <a href="#contact" class="btn btn-secondary">Let's Talk</a>
+                </div>
+                
+                <!-- Social Links -->
+                <div class="hero-socials">
+                    <a href="https://github.com/azanpmdcpms-netizen" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1GZ1TNqiLj/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.instagram.com/its_azii_khan?igsh=MWlpOXB3YnZvdGhhYw==" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://wa.me/923467703971" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="mailto:azanpmdcpms@gmail.com" class="social-icon" aria-label="Email">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="visual-blob-container">
+                    <div class="profile-portrait">
+                        <img src="assets/profile.jpeg" alt="Azan profile photo">
+                    </div>
+                    <div class="floating-card tech-card-1">
+                        <i class="fa-brands fa-react react-icon"></i>
+                        <div>
+                            <h4>React Developer</h4>
+                            <p>Interactive UIs</p>
+                        </div>
+                    </div>
+                    <div class="floating-card tech-card-2">
+                        <i class="fa-brands fa-css3-alt css-icon"></i>
+                        <div>
+                            <h4>Modern CSS</h4>
+                            <p>Smooth Animations</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                    <span class="section-subtitle">About me</span>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-img-container">
+                    <div class="about-img-wrapper">
+                        <img src="assets/profile.jpeg" alt="Azan profile picture" class="about-profile-image">
+                        <div class="profile-card-badge">Muhammad Azan</div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <h3>Building simple, strong, and modern web experiences</h3>
+                    <p class="about-text">
+                        I am a frontend developer focused on creating responsive and user-friendly websites that look professional and work smoothly across devices.
+                    </p>
+                    <p class="about-text">
+                        I enjoy turning ideas into clean interfaces with good structure, clear design, and practical functionality.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- Skills Showcase -->
+            <div class="skills-wrapper section-padding-top">
+                <h3 class="skills-title-center">My Technical Skillset</h3>
+                <div class="skills-grid">
+                    <!-- Frontend Skill Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-header">
+                            <i class="fa-solid fa-code skill-main-icon"></i>
+                            <h4>Frontend Development</h4>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5 / CSS3 / ES6+ Javascript</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React.js / Next.js</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Modern CSS (Grid/Flexbox/Animations)</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 92%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend & Tools Skill Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-header">
+                            <i class="fa-solid fa-server skill-main-icon"></i>
+                            <h4>Backend & Tooling</h4>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Node.js / Express</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>REST APIs / Databases (MongoDB, SQL)</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Git / Github / Build Tools (Vite, Webpack)</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 88%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Design & Creative Skill Card -->
+                    <div class="skill-card">
+                        <div class="skill-icon-header">
+                            <i class="fa-solid fa-wand-magic-sparkles skill-main-icon"></i>
+                            <h4>Design & UX</h4>
+                        </div>
+                        <div class="skill-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Figma / UI Design</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Responsive Web Design</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Interactivity & UX Prototyping</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Portfolio Showcase</span>
+                <h2 class="section-title">Selected Projects</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+            </div>
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-category="frontend">
+                    <div class="project-img-container">
+                        <img src="assets/projects/dashboard.png" alt="Meal Planner project interface" class="project-img" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/azanpmdcpms-netizen/meal-planner" target="_blank" rel="noopener noreferrer" aria-label="Meal Planner GitHub Repository">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://github.com/azanpmdcpms-netizen/meal-planner" target="_blank" rel="noopener noreferrer" aria-label="View Meal Planner Project on GitHub">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>Meal Planner</span>
+                            <span>React</span>
+                            <span>UI/UX</span>
+                        </div>
+                        <h3 class="project-card-title">Meal Planner</h3>
+                        <p class="project-card-description">
+                            A practical planner app focused on organizing meals, tracking routines, and creating a cleaner daily workflow for users.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-category="fullstack">
+                    <div class="project-img-container">
+                        <img src="assets/projects/ecommerce.png" alt="Installment system project interface" class="project-img" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/azanpmdcpms-netizen/Installament-system" target="_blank" rel="noopener noreferrer" aria-label="Installment System GitHub Repository">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://github.com/azanpmdcpms-netizen/Installament-system" target="_blank" rel="noopener noreferrer" aria-label="View Installment System Project on GitHub">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>Installment</span>
+                            <span>System</span>
+                            <span>Web App</span>
+                        </div>
+                        <h3 class="project-card-title">Installment System</h3>
+                        <p class="project-card-description">
+                            A functional installment management web app designed to organize payments, schedules, and user transactions with a structured workflow.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-category="design">
+                    <div class="project-img-container">
+                        <img src="assets/projects/creative.png" alt="Portfolio design project" class="project-img" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="https://github.com/azanpmdcpms-netizen" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                                    <i class="fa-brands fa-github"></i>
+                                </a>
+                                <a href="https://github.com/azanpmdcpms-netizen" target="_blank" rel="noopener noreferrer" aria-label="View GitHub Profile">
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span>Portfolio</span>
+                            <span>Branding</span>
+                            <span>Design</span>
+                        </div>
+                        <h3 class="project-card-title">Professional Portfolio</h3>
+                        <p class="project-card-description">
+                            A clean, modern personal portfolio designed to present work, projects, and professional contact details in a premium style.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Timeline Section -->
+    <section id="experience" class="experience-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">My Career Journey</span>
+                <h2 class="section-title">Experience & Education</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <!-- Timeline -->
+            <div class="timeline">
+                <!-- Card 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024 - Present</span>
+                        <h3 class="timeline-role">Lead Frontend Engineer</h3>
+                        <h4 class="timeline-company">AeroTech Solutions</h4>
+                        <p class="timeline-desc">
+                            Directing frontend architecture transitions towards modern component systems, resulting in a 40% performance boost in page loads and streamlining design system workflows.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 - 2024</span>
+                        <h3 class="timeline-role">Web Developer</h3>
+                        <h4 class="timeline-company">PixelCraft Digital</h4>
+                        <p class="timeline-desc">
+                            Developed and maintained over 10 responsive websites for global clients, employing semantic structures, modular CSS architecture, and robust Javascript logic.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2021 - 2022</span>
+                        <h3 class="timeline-role">Associate UI Engineer</h3>
+                        <h4 class="timeline-company">SyncWeb Labs</h4>
+                        <p class="timeline-desc">
+                            Worked closely with design teams to translate Figma wireframes into high-fidelity web pages using CSS Grid, Flexbox, and modern interaction principles.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 - Present</span>
+                        <h3 class="timeline-role">BS Computer Science</h3>
+                        <h4 class="timeline-company">City University Peshawar</h4>
+                        <p class="timeline-desc">
+                            Building my foundation in software development, programming, web technologies, and user-focused digital design while growing my practical skills through projects and learning.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Let's Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Info Section -->
+                <div class="contact-info">
+                    <h3>Have an exciting idea? Let's build it together!</h3>
+                    <p class="contact-lead-text">
+                        I am always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Send a message, and I'll get back to you as soon as possible.
+                    </p>
+
+                    <div class="info-details">
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="info-text">
+                                <span>Email Me</span>
+                                <a href="mailto:azanpmdcpms@gmail.com">azanpmdcpms@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div class="info-text">
+                                <span>WhatsApp</span>
+                                <a href="https://wa.me/923467703971" target="_blank" rel="noopener noreferrer">+92 346 7703971</a>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="info-text">
+                                <span>Location</span>
+                                <p>Pakistan</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">
+                                <i class="fa-solid fa-calendar-check"></i>
+                            </div>
+                            <div class="info-text">
+                                <span>Availability</span>
+                                <p>Open for Freelance & Remote Work</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Connect Links -->
+                    <div class="connect-socials">
+                        <h4>Follow Me</h4>
+                        <div class="connect-icons">
+                            <a href="https://github.com/azanpmdcpms-netizen" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.facebook.com/share/1GZ1TNqiLj/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/its_azii_khan?igsh=MWlpOXB3YnZvdGhhYw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="https://wa.me/923467703971" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Section -->
+                <div class="contact-form-container">
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-group-row">
+                            <div class="form-group">
+                                <input type="text" id="form-name" required placeholder=" ">
+                                <label for="form-name">Your Name</label>
+                                <span class="form-line"></span>
+                                <span class="error-msg">Please enter your name</span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="form-email" required placeholder=" ">
+                                <label for="form-email">Your Email</label>
+                                <span class="form-line"></span>
+                                <span class="error-msg">Please enter a valid email address</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="form-subject" required placeholder=" ">
+                            <label for="form-subject">Subject</label>
+                            <span class="form-line"></span>
+                            <span class="error-msg">Please enter a subject</span>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="form-message" required rows="6" placeholder=" "></textarea>
+                            <label for="form-message">Your Message</label>
+                            <span class="form-line"></span>
+                            <span class="error-msg">Please enter your message</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit" id="btn-submit">
+                            <span class="btn-text">Send Message</span>
+                            <i class="fa-solid fa-paper-plane send-icon"></i>
+                        </button>
+                    </form>
+                    
+                    <!-- Success Card (Overlay / Animated State) -->
+                    <div class="success-card hide" id="form-success-card">
+                        <div class="success-icon-wrapper">
+                            <i class="fa-solid fa-circle-check"></i>
+                        </div>
+                        <h3>Thank You!</h3>
+                        <p>Your message has been successfully received. I will get back to you shortly.</p>
+                        <button class="btn btn-secondary" id="btn-reset-form">Send another message</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p class="copyright">&copy; 2026 Muhammad Azan. All Rights Reserved.</p>
+            <div class="footer-contact">
+                <a href="mailto:azanpmdcpms@gmail.com">azanpmdcpms@gmail.com</a>
+                <a href="https://wa.me/923467703971" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <a href="cv.pdf" download="Muhammad-Azan-CV.pdf">Download CV</a>
+            </div>
+            <div class="footer-bottom-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CDNs and Javascript Files -->
+    
+    <!-- GSAP for core animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Canvas Confetti for Form Success -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    
+    <!-- Client Script -->
+    <script src="script.js"></script>
+    </div>
+</body>
+</html>

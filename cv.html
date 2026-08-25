@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Azan | CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b1020;
+      --panel: #111827;
+      --panel-2: #1c2333;
+      --text: #e5e7eb;
+      --muted: #a3a9b6;
+      --accent: #7c6cf6;
+      --accent-2: #b06ef6;
+      --line: rgba(255,255,255,0.08);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top, #0f172a 0%, var(--bg) 45%, #070b16 100%);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+    }
+
+    .page {
+      max-width: 980px;
+      margin: 40px auto;
+      background: rgba(17, 24, 39, 0.9);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.25);
+      overflow: hidden;
+    }
+
+    .header {
+      background: linear-gradient(135deg, rgba(124,108,246,0.18), rgba(176,110,246,0.09));
+      padding: 38px 36px 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 3vw, 3rem);
+      margin: 0;
+      letter-spacing: -0.05em;
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(124,108,246,0.12);
+      border: 1px solid rgba(124,108,246,0.35);
+      color: #d9d3ff;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    .download-btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .download-btn:hover {
+      background: var(--accent-2);
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px 24px;
+      margin-top: 18px;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .contact span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .body {
+      display: grid;
+      grid-template-columns: 1.1fr 1.9fr;
+      gap: 0;
+    }
+
+    .sidebar,
+    .main {
+      padding: 30px 36px;
+    }
+
+    .sidebar {
+      background: rgba(255,255,255,0.02);
+      border-right: 1px solid var(--line);
+    }
+
+    .main {
+      background: rgba(9,13,22,0.35);
+    }
+
+    .section {
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      margin: 0 0 16px;
+      font-size: 1.15rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #f3f4f6;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background: rgba(124,108,246,0.12);
+      border: 1px solid rgba(124,108,246,0.25);
+      color: #ebe7ff;
+      padding: 7px 10px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+    }
+
+    .list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 10px;
+      color: var(--muted);
+    }
+
+    .list li {
+      position: relative;
+      padding-left: 14px;
+    }
+
+    .list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+    }
+
+    .job {
+      margin-bottom: 24px;
+    }
+
+    .job-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .role {
+      font-size: 1.2rem;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .company {
+      color: #d7d9df;
+      font-weight: 600;
+      margin: 4px 0 0;
+    }
+
+    .date {
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      background: rgba(255,255,255,0.04);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 6px 10px;
+    }
+
+    .summary {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .project {
+      margin-bottom: 18px;
+    }
+
+    .project strong {
+      color: #f5f6fb;
+      font-size: 1.02rem;
+    }
+
+    .project p {
+      margin: 6px 0 0;
+      color: var(--muted);
+    }
+
+    @media (max-width: 760px) {
+      .page { margin: 20px 16px; }
+      .body { grid-template-columns: 1fr; }
+      .sidebar { border-right: none; border-bottom: 1px solid var(--line); }
+      .sidebar, .main { padding: 22px 20px; }
+      .header { padding: 26px 20px 20px; }
+      .contact { gap: 10px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="header-top">
+        <div>
+          <h1>Muhammad Azan</h1>
+        </div>
+        <div>
+          <span class="tag">Software Engineering Student</span>
+          <a class="download-btn" href="cv.pdf" download="Muhammad-Azan-CV.pdf">Download CV</a>
+        </div>
+      </div>
+      <div class="contact">
+        <span>Charsadda, Peshawar, Pakistan</span>
+        <span>+92 346 7703971</span>
+        <span>azanpmdcpms@gmail.com</span>
+      </div>
+    </header>
+
+    <div class="body">
+      <aside class="sidebar">
+        <section class="section">
+          <h2>Profile</h2>
+          <p class="summary">
+            Software Engineering student in final semester with a strong focus on software development and database-driven systems. Hands-on experience gained through real-world internships and independent projects covering both application development and structured data handling. Skilled in Python and SQL, with additional working knowledge of database design for building complete, end-to-end solutions. Motivated to apply technical and analytical expertise to build innovative, scalable, and high-impact software systems in a professional engineering role.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2>Skills</h2>
+          <div class="skills">
+            <span class="skill">Python</span>
+            <span class="skill">SQL</span>
+            <span class="skill">Data Cleaning</span>
+            <span class="skill">Data Analysis</span>
+            <span class="skill">MySQL</span>
+            <span class="skill">Database Design</span>
+            <span class="skill">Git &amp; GitHub</span>
+            <span class="skill">Microsoft Excel</span>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Professional Skills</h2>
+          <ul class="list">
+            <li>Problem Solving &amp; Analytical Thinking</li>
+            <li>Communication &amp; Teamwork</li>
+            <li>Time Management</li>
+          </ul>
+        </section>
+      </aside>
+
+      <main class="main">
+        <section class="section">
+          <h2>Experience</h2>
+
+          <div class="job">
+            <div class="job-head">
+              <div>
+                <p class="role">Data Researcher</p>
+                  <p class="company">Pashto Times (Startup), Peshawar, Pakistan</p>
+              </div>
+                <span class="date">September 2025 - Present</span>
+            </div>
+              <ul class="list">
+                <li>Collect, clean, and organize data related to news trends, audience insights, and content performance.</li>
+                <li>Analyze audience engagement patterns to support editorial and content decisions.</li>
+                <li>Maintain structured datasets and reports used by the editorial team to track performance over time.</li>
+              </ul>
+          </div>
+
+          <div class="job">
+            <div class="job-head">
+              <div>
+                <p class="role">Python Developer (Intern)</p>
+                  <p class="company">SoftGrowtech</p>
+              </div>
+                <span class="date">Internship</span>
+            </div>
+              <ul class="list">
+                <li>Contributed to software solutions using Python as part of a collaborative development team.</li>
+                <li>Wrote clean, efficient, and well-documented code following team standards.</li>
+                <li>Debugged applications and resolved issues to improve reliability and performance.</li>
+                <li>Gained practical experience in real-world development workflows and code optimization.</li>
+              </ul>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Projects</h2>
+
+          <div class="project">
+            <strong>Meal Planner - Mobile Application</strong>
+            <p>Designed and developed a meal planning application to help users plan meals, organize recipes, and stay on track with their nutrition goals. Built a clean, user-friendly interface covering onboarding, meal browsing, and planning screens.</p>
+          </div>
+
+          <div class="project">
+            <strong>Installment Management System - Web/Desktop Application</strong>
+            <p>Developed a system to manage customer installment plans, track due payments, and monitor outstanding balances. Designed a relational database structure and implemented payment schedules to reduce manual tracking errors.</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Education</h2>
+          <div class="job">
+            <div class="job-head">
+              <div>
+                <p class="role">BS, Software Engineering</p>
+                <p class="company">City University of Science and Information Technology, Peshawar, Pakistan</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="job">
+            <p class="role">FSc (Pre-Engineering)</p>
+            <p class="company">Peshawar Model Degree College, Peshawar, Pakistan</p>
+          </div>
+
+          <div class="job">
+            <p class="role">Matriculation</p>
+            <p class="company">Peshawar Model School, Charsadda Campus, Pakistan</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>Additional Information</h2>
+          <p class="summary">Languages: English, Urdu, Pashto</p>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>
